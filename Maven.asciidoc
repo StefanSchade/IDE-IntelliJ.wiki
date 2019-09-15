@@ -1,7 +1,8 @@
 = Config Stuff
+
 * Configure Maven under Settings -> Search Maven
   ** Tick "Import Maven projects automatically
 
-|-------------
-||
-|-------------
+|===
+|a|b
+|===
