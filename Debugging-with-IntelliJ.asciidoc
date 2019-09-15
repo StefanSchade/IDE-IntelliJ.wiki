@@ -1,1 +1,26 @@
-= Debugging
+= Caveats
+
+* The use of the internal Debugger with class files requires debugging information. Some third party libraries provide a special release with debug information
+* This is not a problem for our own applications, since we have the source.
+* Worst case we can follow the code until the third party library. We will be able to tell, what went in and what came out.
+
+* Debuger might slow down applications
+* Debugger might influence multithreading behaviour, probelm when finding multithreading problems.
+
+== start
+
+=== debugging
+
+=== breakpoints
+
+* line has not been executed yet
+* breakpoints cause the application to suspend before the code has been executed yet
+
+
+==== debug tab
+== frame
+== variables
+== threads
+stacktrace
+=== thread selector
+
