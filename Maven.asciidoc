@@ -6,3 +6,6 @@
 |===
 |a|b
 |===
+
+
+* you can build projects based on archtype
