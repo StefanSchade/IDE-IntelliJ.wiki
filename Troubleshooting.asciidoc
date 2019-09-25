@@ -1,2 +1,9 @@
 == Open Dialog freeze
 
+== Java Version 1.5 sticks in a maven project 
+
+Version has to be changed:
+
+* Project settings
+* Pom.xml
+*  Settings > Build, Execution, Deployment > Compiler > Java Compiler 
